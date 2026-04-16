@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.eggs/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Configs with secrets
+.env
+*.env.*
+secrets.yaml
+
+# Data - tabular
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.h5
+*.hdf5
+
+# Data - images & pathology
+*.png
+*.jpg
+*.jpeg
+*.tiff
+*.tif
+*.svs
+*.ndpi
+*.mrxs
+*.scn
+*.vms
+*.vsi
+
+# Data - other binary
+*.npy
+*.npz
+*.pkl
+*.pickle
+
+# Model weights & checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.pb
+
+# Experiment outputs
+outputs/
+output/
+results/
+logs/
+log_files/
+runs/
+wandb/
+mlruns/
+lightning_logs/
+
+# Cluster job logs
+*.out
+*.err
+*.lsf
