@@ -79,3 +79,4 @@ lightning_logs/
 *.out
 *.err
 *.lsf
+*.json
